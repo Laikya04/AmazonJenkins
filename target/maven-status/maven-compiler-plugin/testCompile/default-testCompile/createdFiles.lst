@@ -1,0 +1,4 @@
+pages\AmazonHomePage.class
+base\BaseClass.class
+stepdefinitions\AmazonSteps.class
+runner\TestRunner.class
